@@ -1,0 +1,15 @@
+# Python Expense Tracker (CLI)
+
+Track expenses from terminal, save to CSV, and generate monthly summaries.
+
+## Features
+- Add expense (date, amount, category, note)
+- List & filter expenses
+- Monthly totals
+- Pie chart by category
+
+## Run
+```bash
+pip install pandas matplotlib
+python main.py
+S
